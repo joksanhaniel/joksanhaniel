@@ -2,7 +2,7 @@
 
 <p align="center">
   Ingeniero en Sistemas · IT Manager · Fundador de <a href="https://github.com/lencatech">LencaTech</a><br>
-  Software, redes y tecnología industrial hecho en Honduras 🇭🇳
+  Software, ciberseguridad, telecomunicaciones, soporte y tecnología industrial
 </p>
 
 ---
