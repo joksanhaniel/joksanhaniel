@@ -2,7 +2,7 @@
 
 <p align="center">
   Ingeniero en Sistemas · IT Manager · Fundador de <a href="https://github.com/lencatech">LencaTech</a><br>
-  Software, ciberseguridad, telecomunicaciones, soporte y tecnología industrial
+  Software, redes y tecnología industrial hecho en Honduras 🇭🇳
 </p>
 
 ---
@@ -18,13 +18,13 @@
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | **[LencaPOS](https://lencatech.com/lencapos/)** | Punto de venta en la nube con facturación SAR (CAI, notas de crédito, libro de ventas). Multi-cliente, una base de datos por negocio. | Odoo 18 · PostgreSQL · Caddy · DigitalOcean |
-| **LencaPOS Escritorio** | Punto de venta y facturación que funciona en la red local, sin internet. Incluye un módulo de taller mecánico. | Electron · React · Fastify · PostgreSQL |
+| **[LencaPOS Escritorio](https://github.com/lencatech/lencapos-info)** | Punto de venta y facturación que funciona en la red local, sin internet. Incluye un módulo de taller mecánico. | Electron · React · Fastify · PostgreSQL |
 | **[SIGISP](https://lencatech.com/sigisp/)** | Gestión para ISP/WISP: clientes, planes, facturación con corte y reconexión automática, e integración con MikroTik por WireGuard. | Django 5 · DRF · Angular 21 · Django-Q2 |
 | **MPP365 – MultiProject Pro** | Gestión para constructoras: proyectos, planillas, gastos y maquinaria. Multiempresa y PWA. | Django · PostgreSQL · API REST + JWT · Docker |
-| **Joconguera** | Juego 3D educativo sobre la historia de Candelaria, Lempira, sobre el relieve real del municipio. | Three.js · Django · Expo · pywebview |
+| **[Joconguera](https://github.com/lencatech/joconguera-info)** | Juego 3D educativo sobre la historia de Candelaria, Lempira, sobre el relieve real del municipio. | Three.js · Django · Expo · pywebview |
 | **[LAP](https://lencatech.com/lap/)** | Plataforma de administración de préstamos y cobranza. | Ionic · Angular · Node.js |
 
-> La mayoría del código es privado porque son productos en producción. Puedo mostrar demos si te interesan.
+> La mayoría del código es privado porque son productos en producción. Cada producto tiene su vitrina pública: [LencaPOS](https://github.com/lencatech/lencapos-info) · [SIGISP](https://github.com/lencatech/sigisp-info) · [LAP](https://github.com/lencatech/lap-info) · [Joconguera](https://github.com/lencatech/joconguera-info).
 
 ### Tecnologías
 
